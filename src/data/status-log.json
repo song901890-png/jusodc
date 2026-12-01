@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-01",
+    "id": "kakaobank",
+    "from": "error",
+    "to": "ok"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "perplexity",
+    "from": "ok",
+    "to": "restricted"
+  },
+  {
     "date": "2026-11-28",
     "id": "perplexity",
     "from": "restricted",
