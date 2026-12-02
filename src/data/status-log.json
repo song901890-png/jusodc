@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-03",
+    "id": "perplexity",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
     "date": "2026-12-01",
     "id": "kakaobank",
     "from": "error",
