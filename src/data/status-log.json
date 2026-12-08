@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-08",
+    "id": "11st",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "perplexity",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
     "date": "2026-12-07",
     "id": "perplexity",
     "from": "ok",
