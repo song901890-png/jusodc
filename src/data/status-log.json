@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-18",
+    "id": "11st",
+    "from": "ok",
+    "to": "restricted",
+    "note": "timeout"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "danawa",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "kakao-webtoon",
+    "from": "ok",
+    "to": "restricted"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "novelpia",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "perplexity",
+    "from": "ok",
+    "to": "restricted"
+  },
+  {
     "date": "2026-12-16",
     "id": "11st",
     "from": "restricted",
