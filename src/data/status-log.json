@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-19",
+    "id": "danawa",
+    "from": "ok",
+    "to": "restricted"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "kakao-webtoon",
+    "from": "restricted",
+    "to": "ok",
+    "note": "https://webtoon.kakao.com/my-page?tab=own"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "novelpia",
+    "from": "ok",
+    "to": "restricted"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "perplexity",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
     "date": "2026-12-18",
     "id": "11st",
     "from": "ok",
