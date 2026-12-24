@@ -1,344 +1,334 @@
 {
-  "checkedAt": "2026-12-23T01:16:08.218Z",
+  "checkedAt": "2026-12-24T01:18:50.195Z",
   "results": {
     "google": {
       "state": "ok",
       "code": 200,
-      "ms": 232
+      "ms": 617
     },
     "bing": {
       "state": "ok",
       "code": 200,
-      "ms": 265
+      "ms": 629
     },
     "naver": {
       "state": "ok",
       "code": 200,
-      "ms": 390
-    },
-    "kbs-news": {
-      "state": "ok",
-      "code": 200,
-      "ms": 414
-    },
-    "coupang": {
-      "state": "restricted",
-      "code": 403,
-      "ms": 425
-    },
-    "gmarket": {
-      "state": "restricted",
-      "code": 403,
-      "ms": 346
-    },
-    "danawa": {
-      "state": "ok",
-      "code": 200,
-      "ms": 581
+      "ms": 873
     },
     "naver-news": {
       "state": "ok",
       "code": 200,
-      "ms": 1265
+      "ms": 1227
     },
-    "musinsa": {
+    "kbs-news": {
       "state": "ok",
       "code": 200,
-      "ms": 916,
-      "finalUrl": "https://global.musinsa.com/choose-location"
+      "ms": 1585
     },
-    "yna": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1422
+    "coupang": {
+      "state": "restricted",
+      "code": 403,
+      "ms": 1195
     },
-    "kbstar": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1143
-    },
-    "shinhan": {
-      "state": "ok",
-      "code": 200,
-      "ms": 752
-    },
-    "toss": {
-      "state": "ok",
-      "code": 200,
-      "ms": 956
-    },
-    "hana": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1096
-    },
-    "kakaobank": {
-      "state": "ok",
-      "code": 200,
-      "ms": 583
-    },
-    "nhis": {
-      "state": "ok",
-      "code": 200,
-      "ms": 994
-    },
-    "nps": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1973,
-      "finalUrl": "https://www.nps.or.kr/gate.do"
-    },
-    "woori": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1802,
-      "fails": 1
-    },
-    "netflix": {
-      "state": "ok",
-      "code": 200,
-      "ms": 532,
-      "finalUrl": "https://www.netflix.com/kr/"
-    },
-    "tving": {
-      "state": "ok",
-      "code": 200,
-      "ms": 839
-    },
-    "wavve": {
-      "state": "ok",
-      "code": 200,
-      "ms": 66
-    },
-    "coupangplay": {
-      "state": "ok",
-      "code": 200,
-      "ms": 643
-    },
-    "youtube": {
-      "state": "ok",
-      "code": 200,
-      "ms": 330
-    },
-    "disneyplus": {
-      "state": "ok",
-      "code": 200,
-      "ms": 254
-    },
-    "daum": {
-      "state": "ok",
-      "code": 200,
-      "ms": 2583,
-      "fails": 1
+    "gmarket": {
+      "state": "restricted",
+      "code": 403,
+      "ms": 995
     },
     "daum-news": {
       "state": "ok",
       "code": 200,
-      "ms": 2398,
-      "fails": 1
+      "ms": 2347
     },
-    "naver-webtoon": {
+    "daum": {
       "state": "ok",
       "code": 200,
-      "ms": 1887,
-      "finalUrl": "https://comic.naver.com/index"
+      "ms": 2445
+    },
+    "danawa": {
+      "state": "restricted",
+      "code": 403,
+      "ms": 1145
+    },
+    "shinhan": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1356
+    },
+    "yna": {
+      "state": "ok",
+      "code": 200,
+      "ms": 3264
+    },
+    "woori": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1703
+    },
+    "kbstar": {
+      "state": "ok",
+      "code": 200,
+      "ms": 2532
+    },
+    "toss": {
+      "state": "ok",
+      "code": 200,
+      "ms": 2016
+    },
+    "kakaobank": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1688
+    },
+    "gov24": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1634
+    },
+    "musinsa": {
+      "state": "ok",
+      "code": 200,
+      "ms": 3696,
+      "finalUrl": "https://global.musinsa.com/choose-location"
+    },
+    "hana": {
+      "state": "ok",
+      "code": 200,
+      "ms": 2574
+    },
+    "hometax": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1261
+    },
+    "nhis": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1775
+    },
+    "wavve": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1058
+    },
+    "epost": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1638
+    },
+    "tving": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1710
+    },
+    "disneyplus": {
+      "state": "ok",
+      "code": 200,
+      "ms": 352
+    },
+    "youtube": {
+      "state": "ok",
+      "code": 200,
+      "ms": 560
+    },
+    "coupangplay": {
+      "state": "ok",
+      "code": 200,
+      "ms": 824
+    },
+    "netflix": {
+      "state": "ok",
+      "code": 200,
+      "ms": 2371,
+      "finalUrl": "https://www.netflix.com/kr/"
     },
     "kakao-webtoon": {
       "state": "ok",
       "code": 200,
-      "ms": 483,
+      "ms": 1345,
       "finalUrl": "https://webtoon.kakao.com/my-page?tab=own"
     },
     "kakaopage": {
       "state": "ok",
       "code": 200,
-      "ms": 581
+      "ms": 1406
     },
     "ridi": {
       "state": "ok",
       "code": 200,
-      "ms": 442,
+      "ms": 1441,
       "finalUrl": "https://ridibooks.com/comics/ebook"
     },
     "novelpia": {
-      "state": "ok",
-      "code": 200,
-      "ms": 238
+      "state": "restricted",
+      "code": 403,
+      "ms": 181
     },
     "claude": {
       "state": "restricted",
       "code": 403,
-      "ms": 73
-    },
-    "chatgpt": {
-      "state": "ok",
-      "code": 200,
-      "ms": 196
-    },
-    "gemini": {
-      "state": "ok",
-      "code": 200,
-      "ms": 599
-    },
-    "gov24": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1664,
-      "fails": 1
-    },
-    "perplexity": {
-      "state": "restricted",
-      "code": 403,
-      "ms": 64
-    },
-    "wrtn": {
-      "state": "ok",
-      "code": 200,
-      "ms": 608
-    },
-    "munpia": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1164
-    },
-    "hometax": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1302,
-      "fails": 1
-    },
-    "naver-map": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1345,
-      "finalUrl": "https://map.naver.com/p/"
+      "ms": 87
     },
     "ecrm": {
       "state": "ok",
       "code": 200,
-      "ms": 4036,
-      "finalUrl": "https://ecrm.police.go.kr/minwon/main",
-      "fails": 1
+      "ms": 3609,
+      "finalUrl": "https://ecrm.police.go.kr/minwon/main"
     },
-    "korail": {
+    "chatgpt": {
       "state": "ok",
       "code": 200,
-      "ms": 1600
+      "ms": 171
     },
-    "srt": {
+    "gemini": {
       "state": "ok",
       "code": 200,
-      "ms": 1616,
-      "finalUrl": "https://etk.srail.kr/main.do"
+      "ms": 203
     },
-    "qnet": {
+    "perplexity": {
       "state": "ok",
       "code": 200,
-      "ms": 619
+      "ms": 148
     },
-    "epost": {
+    "naver-webtoon": {
       "state": "ok",
       "code": 200,
-      "ms": 2105,
-      "fails": 1
+      "ms": 2062,
+      "finalUrl": "https://comic.naver.com/index"
     },
-    "instagram": {
+    "wrtn": {
       "state": "ok",
       "code": 200,
-      "ms": 154
+      "ms": 1236
     },
-    "x": {
+    "munpia": {
       "state": "ok",
       "code": 200,
-      "ms": 51
+      "ms": 3771
     },
-    "facebook": {
-      "state": "restricted",
-      "code": 400,
-      "ms": 188
-    },
-    "11st": {
-      "state": "restricted",
-      "ms": 15002
-    },
-    "ebs": {
+    "nps": {
       "state": "ok",
       "code": 200,
-      "ms": 1731,
-      "finalUrl": "https://www.ebs.co.kr/main?NaPm=ctDhf2bviewCciD0Gy1001FZzHfpCO600-MCtrDsaCetDhf3rbd2wCbaD1E0CaaD1E0ChkDb03c9555b13"
+      "ms": 6787,
+      "finalUrl": "https://www.nps.or.kr/gate.do"
     },
-    "baemin": {
+    "naver-map": {
       "state": "ok",
       "code": 200,
-      "ms": 436
-    },
-    "naver-cafe": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1196,
-      "finalUrl": "https://section.cafe.naver.com/ca-fe/"
-    },
-    "kmooc": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1813
-    },
-    "naver-blog": {
-      "state": "ok",
-      "code": 200,
-      "ms": 926,
-      "finalUrl": "https://section.blog.naver.com/BlogHome.naver"
-    },
-    "yogiyo": {
-      "state": "restricted",
-      "code": 403,
-      "ms": 344
-    },
-    "bunjang": {
-      "state": "ok",
-      "code": 200,
-      "ms": 320
-    },
-    "daangn": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1087,
-      "finalUrl": "https://www.daangn.com/kr/"
-    },
-    "weather": {
-      "state": "ok",
-      "code": 200,
-      "ms": 1578,
-      "finalUrl": "https://www.weather.go.kr/w/index.do"
-    },
-    "cjlogistics": {
-      "state": "ok",
-      "code": 200,
-      "ms": 4249
+      "ms": 3441,
+      "finalUrl": "https://map.naver.com/p/"
     },
     "kakao-map": {
       "state": "restricted",
       "code": 403,
-      "ms": 2445,
-      "fails": 1
-    },
-    "saramin": {
-      "state": "ok",
-      "code": 200,
-      "ms": 6312,
-      "finalUrl": "https://www.saramin.co.kr/zf_user/",
-      "fails": 1
+      "ms": 3557
     },
     "jobkorea": {
       "state": "ok",
       "code": 200,
-      "ms": 1053,
-      "fails": 1
+      "ms": 1510
+    },
+    "korail": {
+      "state": "ok",
+      "code": 200,
+      "ms": 4130
+    },
+    "srt": {
+      "state": "ok",
+      "code": 200,
+      "ms": 4440,
+      "finalUrl": "https://etk.srail.kr/main.do"
+    },
+    "instagram": {
+      "state": "ok",
+      "code": 200,
+      "ms": 886
+    },
+    "qnet": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1847
+    },
+    "x": {
+      "state": "ok",
+      "code": 200,
+      "ms": 686
+    },
+    "facebook": {
+      "state": "restricted",
+      "code": 400,
+      "ms": 327
+    },
+    "baemin": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1173
+    },
+    "kmooc": {
+      "state": "ok",
+      "code": 200,
+      "ms": 2635
+    },
+    "naver-blog": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1297,
+      "finalUrl": "https://section.blog.naver.com/BlogHome.naver"
+    },
+    "ebs": {
+      "state": "ok",
+      "code": 200,
+      "ms": 3202,
+      "finalUrl": "https://www.ebs.co.kr/main?NaPm=ctDhf2bviewCciD0Gy1001FZzHfpCO600-MCtrDsaCetDhf3rbd2wCbaD1E0CaaD1E0ChkDb03c9555b13"
+    },
+    "bunjang": {
+      "state": "ok",
+      "code": 200,
+      "ms": 385
+    },
+    "11st": {
+      "state": "restricted",
+      "ms": 15001
+    },
+    "naver-cafe": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1979,
+      "finalUrl": "https://section.cafe.naver.com/ca-fe/"
+    },
+    "yogiyo": {
+      "state": "restricted",
+      "code": 403,
+      "ms": 841
+    },
+    "daangn": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1110,
+      "finalUrl": "https://www.daangn.com/kr/"
+    },
+    "cjlogistics": {
+      "state": "ok",
+      "code": 200,
+      "ms": 1722
+    },
+    "weather": {
+      "state": "ok",
+      "code": 200,
+      "ms": 3290,
+      "finalUrl": "https://www.weather.go.kr/w/index.do"
+    },
+    "saramin": {
+      "state": "ok",
+      "code": 200,
+      "ms": 11791,
+      "finalUrl": "https://www.saramin.co.kr/zf_user/"
     },
     "work24": {
       "state": "error",
-      "ms": 10488,
-      "fails": 39
+      "ms": 15001,
+      "fails": 40
     }
   }
 }
