@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-28",
+    "id": "danawa",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "novelpia",
+    "from": "restricted",
+    "to": "ok"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "perplexity",
+    "from": "ok",
+    "to": "restricted"
+  },
+  {
     "date": "2026-12-24",
     "id": "danawa",
     "from": "ok",
