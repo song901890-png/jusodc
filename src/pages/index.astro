@@ -58,6 +58,11 @@ const jsonLd = graph(
       <li>매일 접속 점검</li>
       <li>광고로 순서 안 바꿈</li>
     </ul>
+    {/* 외부 사이트 버튼. 등록 목록(sites.json)·구조화 데이터·매일 점검에 넣지 않고,
+        검색 로봇이 따라가거나 평가를 넘기지 않도록 nofollow 를 붙인다. */}
+    <p class="hero-out">
+      <a class="btn btn-primary" href="https://baro12.com/" target="_blank" rel="nofollow noopener noreferrer">주소요</a>
+    </p>
     <Checker headingLevel="h2" />
   </section>
 
